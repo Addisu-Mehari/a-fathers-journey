@@ -1,0 +1,90 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A Father's Journey Storyboard",
+  "type": "object",
+  "required": [
+    "project",
+    "characters",
+    "music",
+    "shots",
+    "end_card"
+  ],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": [
+        "title",
+        "total_duration_seconds",
+        "shot_count",
+        "shot_duration_seconds"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "total_duration_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "shot_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "shot_duration_seconds": {
+          "type": "integer",
+          "minimum": 1
+}
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration_seconds",
+          "title",
+          "visual_prompt",
+          "motion_prompt",
+          "narration_am",
+          "subtitle_en"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "visual_prompt": {
+            "type": "string"
+          },
+          "motion_prompt": {
+            "type": "string"
+          },
+          "narration_am": {
+            "type": "string"
+          },
+          "subtitle_en": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "characters": {
+      "type": "object"
+    },
+    "music": {
+      "type": "object"
+    },
+    "end_card": {
+      "type": "object"
+    }
+  }
+}

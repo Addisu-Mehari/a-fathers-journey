@@ -1,0 +1,142 @@
+
+{
+  "project": {
+    "title": "An Egg Can Walk, One Step at a Time",
+    "title_am": "እንቁላል ቀስ በቀስ",
+    "story_type": "True autobiographical story",
+    "narration_perspective": "First person",
+    "narration_language": "Amharic",
+    "subtitle_language": "English",
+    "total_duration_seconds": 76,
+    "shot_count": 9,
+    "shot_duration_seconds": 8,
+    "aspect_ratios": ["9:16", "16:9"],
+    "tone": [
+      "emotional",
+      "intimate",
+      "reflective",
+      "hopeful",
+      "inspiring"
+    ],
+    "visual_disclosure": "AI-generated illustrative reconstructions, not archival footage."
+  },
+  "characters": {
+    "narrator": {
+      "role": "The son telling his own life story",
+      "visual_guidance": "Use a fictionalized, symbolic representation. Do not claim generated images are actual photographs of the narrator."
+    },
+    "father": {
+      "role": "The narrator's father",
+      "visual_guidance": "Represent him respectfully through symbolic scenes, hands, silhouette, or an indistinct figure. Do not imitate his real face or voice."
+    },
+    "grandmother": {
+      "role": "The person who raised the narrator",
+      "visual_guidance": "Use a respectful, fictionalized or symbolic representation."
+    },
+    "mother": {
+      "role": "The narrator's mother",
+      "visual_guidance": "No invented personal details. Represent the family separation symbolically."
+    }
+  },
+  "music": {
+    "mood": "Reflective, emotional, and ultimately hopeful",
+    "style": "Soft piano, gentle strings, and subtle Ethiopian-inspired acoustic textures",
+    "progression": [
+      "Quiet and reflective at the beginning",
+      "More emotional during the reunion and father's illness",
+      "Warm and hopeful during the narrator's achievements",
+      "Inspirational and gentle at the ending"
+    ],
+    "original_music_required": true
+  },
+  "shots": [
+    {
+      "id": 1,
+      "duration_seconds": 8,
+      "title": "A Separation",
+      "visual_prompt": "A cinematic symbolic scene of a newborn baby's small hand resting in a blanket, followed by two adults shown only as distant silhouettes moving apart. A quiet Ethiopian family setting, soft natural light, restrained emotion, no identifiable real people.",
+      "motion_prompt": "Slow camera movement from the baby's hand toward the distant silhouettes.",
+      "narration_am": "አምስት ወር ልጅ ሳለሁ፣ በእናቴ ወላጆች አለመስማማት ምክንያት ወላጆቼ ተለያዩ።",
+      "subtitle_en": "When I was five months old, my parents separated because of a disagreement with my mother's parents."
+    },
+    {
+      "id": 2,
+      "duration_seconds": 8,
+      "title": "Growing Up Without Him",
+      "visual_prompt": "A symbolic cinematic image of a long road leading toward Sudan, transitioning to a young child growing up in a modest home with a caring grandmother. Warm but subdued light, no identifiable faces.",
+      "motion_prompt": "Slow movement along the road, then a gentle transition to the child beside the grandmother.",
+      "narration_am": "አባቴ ወደ ሱዳን ሸሸ። እኔም ከአያቴ ጋር አደግሁ፤ ለብዙ ዓመታትም አባቴን አላውቅም ነበር።",
+      "subtitle_en": "My father fled to Sudan. I grew up with my grandmother, not knowing my father for many years."
+    },
+    {
+      "id": 3,
+      "duration_seconds": 8,
+      "title": "The Struggle to Learn",
+      "visual_prompt": "A young Ethiopian student studying alone at a simple desk under a small light, schoolbooks open, looking tired but determined. Cinematic realism, quiet atmosphere, no identifiable person.",
+      "motion_prompt": "Slow camera push toward the open books and the student's hands continuing to write.",
+      "narration_am": "የትምህርት ጉዞዬ ቀላል አልነበረም። የሚደግፈኝ አባት ባለመኖሩ ብዙ ተቸግሬ ነበር።",
+      "subtitle_en": "My education was not easy. Growing up without my father's support made the journey difficult."
+    },
+    {
+      "id": 4,
+      "duration_seconds": 8,
+      "title": "His Return",
+      "visual_prompt": "A quiet reunion in a modest family home. A sick Ethiopian father sits resting while his teenage son approaches him gently. Show their reunion through hands and silhouettes, with tenderness and dignity.",
+      "motion_prompt": "A slow camera approach as the son enters and sits near his father.",
+      "narration_am": "አሥራ አንደኛና አሥራ ሁለተኛ ክፍል ሳለሁ፣ አባቴ ታሞ ወደ ቤት ተመለሰ።",
+      "subtitle_en": "When I was in grades eleven and twelve, my father returned home sick."
+    },
+    {
+      "id": 5,
+      "duration_seconds": 8,
+      "title": "Two Months Together",
+      "visual_prompt": "An intimate, respectful scene of a teenage son caring for his sick old Ethipian father after school. The Ethiopian son places water beside him and sits nearby. Their hands meet gently. Convey love, missed years, regret, and a precious short time together. No dramatic exaggeration.",
+      "motion_prompt": "Gentle close-ups of caring hands, followed by a quiet still moment between father and son.",
+      "narration_am": "ለሁለት ወራት ከትምህርት በኋላ አባቴን እንከባከብ ነበር። ከልቤ እወደው ነበር። እሱም ከእኔ ጋር ባሳለፈው ጊዜ የአባትነት ሚናውን በሙሉ ባለመወጣቱ ይጸጸት ነበር።",
+      "subtitle_en": "For two months, I cared for my father after school. I loved him deeply. He regretted not having been there for me as a father."
+    },
+    {
+      "id": 6,
+      "duration_seconds": 8,
+      "title": "The Advice I Never Forgot",
+      "visual_prompt": "A symbolic close-up of an egg resting on the earth, with soft morning light falling across it. Transition to the silhouette of an Ethipian father speaking gently to his son. Poetic, warm, intimate, and hopeful.",
+      "motion_prompt": "Slow focus on the egg, then a gentle transition to the father and son sitting together.",
+      "narration_am": "ከመሞቱ በፊት አባቴ የማልረሳውን ምክር ሰጠኝ። 'እንቁላል ቀስ በቀስ በእግር ይሄዳል' አለኝ። በትዕግሥትና በጽናት ወደ ፊት መጓዝ እንዳለብኝ አስረዳኝ።",
+      "subtitle_en": "Before he died, my father gave me advice I would never forget: 'An egg can walk, one step at a time.' He explained that I should move forward with patience and perseverance."
+    },
+    {
+      "id": 7,
+      "duration_seconds": 8,
+      "title": "One Step Forward",
+      "visual_prompt": "A young Ethiopian student studying with growing confidence, walking toward a university campus, carrying books. Bright morning light, hopeful cinematic atmosphere, fictionalized representation.",
+      "motion_prompt": "A gradual camera movement following the student walking toward the university.",
+      "narration_am": "የአባቴ ምክር በሕይወቴ ላይ ተጽዕኖ አሳደረ። ቀስ በቀስ ተሻሻልኩ፣ ጠንክሬም በመማር ዩኒቨርሲቲ ገባሁ።",
+      "subtitle_en": "My father's advice changed my outlook on life. I improved gradually, worked hard, and entered university."
+    },
+    {
+      "id": 8,
+      "duration_seconds": 8,
+      "title": "Becoming a Support",
+      "visual_prompt": "A young Ethiopian professional working at a computer, followed by a warm symbolic family moment showing care and support. Natural light, quiet pride, realistic but fictionalized.",
+      "motion_prompt": "Slow transition from the professional working to a warm family scene.",
+      "narration_am": "በጽናት ቀጠልኩ። ጥሩ ሥራ አገኘሁ፣ ለቤተሰቤም ድጋፍ መሆን ቻልኩ።",
+      "subtitle_en": "I kept going. I got a good job and became someone my family could rely on."
+    },
+    {
+      "id": 9,
+      "duration_seconds": 8,
+      "title": "The Journey Continues",
+      "visual_prompt": "A present-day Ethiopian learner at a computer studying Python and artificial intelligence. On the desk are a notebook and a laptop showing lines of code. Soft sunrise light, an open road visible through the window, hopeful cinematic ending.",
+      "motion_prompt": "Slow camera movement toward the computer screen, then fade into a bright sunrise.",
+      "narration_am": "ዛሬም አዲስ ጉዞ ጀምሬያለሁ። የአባቴን ምክር እያስታወስኩ፣ ቀስ በቀስ ወደ ሕልሜ እጓዛለሁ።",
+      "subtitle_en": "Today, I have begun a new journey. Remembering my father's advice, I am moving toward my dream, one step at a time."
+    }
+  ],
+  "end_card": {
+    "duration_seconds": 4,
+    "main_text": "ONE STEP AT A TIME",
+    "amharic_text": "እንቁላል ቀስ በቀስ በእግር ይሄዳል",
+    "disclosure": "This film uses AI-generated visuals and audio.",
+    "style": "Simple, elegant, emotional fade-out"
+  }
+}

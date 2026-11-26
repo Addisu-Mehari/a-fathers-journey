@@ -1,0 +1,25 @@
+
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# API credentials
+.env
+.env.*
+
+# Generated production files
+outputs/
+runs.jsonl
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
